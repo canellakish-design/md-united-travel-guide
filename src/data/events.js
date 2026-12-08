@@ -578,18 +578,18 @@ export const events = [
     ages: ['U15', 'U16', 'U17', 'U18/19'],
     teamsList: ['U15 ECNL', 'U15 ECNL RL', 'U16 ECNL', 'U16 ECNL RL', 'U17 ECNL', 'U17 ECNL RL', 'U18/19 ECNL', 'U18/19 ECNL RL'],
     name: 'League Cup @ PDA Blue', dates: 'Sun, Dec 13, 2026', location: 'PDA Blue, New Jersey', venue: PDA_COMPLEX,
-    note: 'Away game at PDA Blue, NJ. All teams also have a home League Cup game Saturday, Dec 12 (vs Match Fit) in Maryland, then travel to NJ and stay Saturday night. Kickoffs below from Athlete One: ECNL teams on Field 5, RL teams on Field 3.',
-    // Away in NJ, but all teams have a Sat 12/12 home game first, so everyone stays Sat night.
+    note: 'Away game at PDA Blue, NJ. All teams also have a home League Cup game Saturday, Dec 12 (vs Match Fit) in Maryland. Overnight rule applies: U15 and U16 teams (kickoff before 1:00 PM) stay Saturday night; U17 and U18/19 teams travel Sunday morning. Kickoffs below from Athlete One: ECNL teams on Field 5, RL teams on Field 3.',
+    // Harry, Tue Dec 8: the 1:00 PM NJ rule applies to this weekend. 2:00 and 4:00 PM kickoffs travel Sunday.
     // Times from the PlayMetrics team calendars (League Cup schedules activated in A1, Aug 27).
     games: [
       { team: 'U16 ECNL', time: '10:00 AM · Field 5', overnight: true },
       { team: 'U16 ECNL RL', time: '10:00 AM · Field 3', overnight: true },
       { team: 'U15 ECNL', time: '12:00 PM · Field 5', overnight: true },
       { team: 'U15 ECNL RL', time: '12:00 PM · Field 3', overnight: true },
-      { team: 'U17 ECNL', time: '2:00 PM · Field 5', overnight: true },
-      { team: 'U17 ECNL RL', time: '2:00 PM · Field 3', overnight: true },
-      { team: 'U18/19 ECNL', time: '4:00 PM · Field 5', overnight: true },
-      { team: 'U18/19 ECNL RL', time: '4:00 PM · Field 3', overnight: true },
+      { team: 'U17 ECNL', time: '2:00 PM · Field 5', overnight: false },
+      { team: 'U17 ECNL RL', time: '2:00 PM · Field 3', overnight: false },
+      { team: 'U18/19 ECNL', time: '4:00 PM · Field 5', overnight: false },
+      { team: 'U18/19 ECNL RL', time: '4:00 PM · Field 3', overnight: false },
     ],
     teams: [] },
 
