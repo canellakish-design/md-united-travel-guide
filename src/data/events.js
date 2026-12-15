@@ -291,27 +291,27 @@ export const events = [
     ],
   },
   {
-    no: 6, sortDate: '2027-01-09', ages: ['U16', 'U17', 'U18/19'], confirmed: true, action: true, travel: 'fly',
+    no: 6, sortDate: '2027-01-09', ages: ['U16', 'U17', 'U18/19'], confirmed: true, action: false, travel: 'fly',
     league: 'ECNL', name: 'ECNL Girls Florida — Winter',
     dates: 'Jan 9–11, 2027 (Sat–Mon)', location: 'Lakewood Ranch, FL',
-    note: 'Placement confirmed by the ECNL on Oct 19; the team list is final. Team hotels changed Nov 20–22 (Jen Pagliaro). Reservations at the previous hotels transfer through the EventConnect confirmation email or EventConnect, (888) 723-2064; no new deposit. Rooms for families who have not booked: team links below.',
+    note: 'Placement confirmed by the ECNL on Oct 19; the team list is final. Team hotels changed Nov 20–22 (Jen Pagliaro). Reservations at the previous hotels transfer through the EventConnect confirmation email or EventConnect, (888) 723-2064; no new deposit. Team hotel blocks closed Sun, Nov 29 (U17) and Thu, Dec 3 (U16, U18/19).',
     teams: [
       { team: 'U16 ECNL', players: 19, playerRooms: 19, coaches: 'Harry Canellakis', coachRooms: 1,
-        bookDeadline: 'Thu, Dec 3 @ 7:00 PM', arrivalDate: 'Fri, Jan 8 (night before)', nights: '3 · Fri·Sat·Sun',
+        bookDeadline: 'Closed — Thu, Dec 3 @ 7:00 PM', arrivalDate: 'Fri, Jan 8 (night before)', nights: '3 · Fri·Sat·Sun',
         teamCode: '#2388674', hotelLink: LWR_U16_CARETTA_BOOKING,
         hotels: [
           { name: 'Caretta Landing Sarasota', address: '5965 Brookhill Boulevard, Sarasota, FL', rooms: 'Standard Room, 2 Queen Beds · replaces Hilton St. Petersburg Carillon Park', bookLink: LWR_U16_CARETTA_BOOKING },
           { name: 'Coral Pointe Sarasota', address: 'Sarasota, FL', rooms: 'Same property as Caretta Landing', bookLink: LWR_U16_CORAL_BOOKING },
         ] },
       { team: 'U17 ECNL', players: 17, playerRooms: 17, coaches: 'Matt Dwyer', coachRooms: 1,
-        bookDeadline: 'Sun, Nov 29 @ 7:00 PM', arrivalDate: 'Fri, Jan 8 (night before)', nights: '3 · Fri·Sat·Sun',
+        bookDeadline: 'Closed — Sun, Nov 29 @ 7:00 PM', arrivalDate: 'Fri, Jan 8 (night before)', nights: '3 · Fri·Sat·Sun',
         teamCode: '#2388676', hotelLink: LWR_U17_FAIRFIELD_BOOKING,
         hotels: [
           { name: 'Fairfield Inn & Suites by Marriott Venice', address: '2935 Executive Drive, Venice, FL', rooms: '7-room block · Studio, 1 King Bed with Sofa Bed · 941-488-4343 · replaces Holiday Inn Express Tampa-Brandon', bookLink: LWR_U17_FAIRFIELD_BOOKING },
           { name: 'TownePlace Suites Venice', address: 'Venice, FL', rooms: 'Transferred reservations only' },
         ] },
       { team: 'U18/19 ECNL', players: 17, playerRooms: 17, coaches: 'Matt Dwyer', coachRooms: 1,
-        bookDeadline: 'Thu, Dec 3 @ 7:00 PM', arrivalDate: 'Fri, Jan 8 (night before)', nights: '3 · Fri·Sat·Sun',
+        bookDeadline: 'Closed — Thu, Dec 3 @ 7:00 PM', arrivalDate: 'Fri, Jan 8 (night before)', nights: '3 · Fri·Sat·Sun',
         teamCode: '#2388677', hotelLink: LWR_U18_STAYBRIDGE_BOOKING,
         hotels: [
           { name: 'Staybridge Suites Sarasota - Bradenton Airport', address: '2645 University Parkway, Sarasota, FL', rooms: 'Suites, 2 Queen Beds + Sofa Bed, Full Kitchen · replaces Holiday Inn Express Tampa-Brandon', bookLink: LWR_U18_STAYBRIDGE_BOOKING },
@@ -344,7 +344,7 @@ export const events = [
 
   // ================= ECNL RL showcases =================
   {
-    no: 10, sortDate: '2027-01-08', ages: ['U17', 'U18/19'], teamsList: ['U17 ECNL RL', 'U18/19 ECNL RL'], confirmed: true, action: true, travel: 'fly',
+    no: 10, sortDate: '2027-01-08', ages: ['U17', 'U18/19'], teamsList: ['U17 ECNL RL', 'U18/19 ECNL RL'], confirmed: true, action: false, travel: 'fly',
     league: 'ECNL RL', name: 'ECNL RL Girls Florida — Winter',
     dates: 'Jan 8–10, 2027 (Fri–Sun)', location: 'Sanford, FL',
     note: 'Placement confirmed by the ECNL on Oct 20; the team list is final. Both teams are in the same hotel. Hotel blocks closed Wed, Nov 11 at 7:00 PM.',
@@ -511,10 +511,10 @@ export const events = [
   // Families book their OWN hotel near the facility IF their team's kickoff meets the
   // overnight rule (NJ before 1 PM · elsewhere before 11 AM). No action until game times
   // are released; then flip action:true and list only the teams that qualify.
-  { no: 18, sortDate: '2026-11-14', league: 'League', type: 'league', confirmed: true, action: true, travel: 'drive',
+  { no: 18, sortDate: '2026-11-14', league: 'League', type: 'league', confirmed: true, action: false, closed: true, travel: 'drive',
     ages: FALL_LEAGUE_AGES, teamsList: FALL_LEAGUE_TEAMS,
     name: 'League @ PDA Blue', dates: 'Sat, Nov 14, 2026', location: 'PDA Blue Main Complex, Somerset, NJ', venue: PDA_COMPLEX,
-    note: 'Rescheduled from Sat, Sep 26, which was rained out. Times and fields from PlayMetrics, checked Nov 4, and approved in Athlete One. All six teams also play PDA White in Toms River on Sunday, Nov 15. U13 ECNL, U14 ECNL and U14 ECNL RL are flagged for Friday and Saturday night — a two-night stay.',
+    note: 'Played Sat, Nov 14, 2026. Rescheduled from Sat, Sep 26, which was rained out. Times and fields from PlayMetrics, checked Nov 4, and approved in Athlete One. All six teams also play PDA White in Toms River on Sunday, Nov 15. U13 ECNL, U14 ECNL and U14 ECNL RL are flagged for Friday and Saturday night — a two-night stay.',
     // NJ venue: overnight if kickoff before 1:00 PM. Times/fields per PlayMetrics, Nov 4,
     // matching Athlete One (ECNL Girls North Atlantic 2026-27, ECNL RL and Pre-ECNL North Atlantic).
     games: [
@@ -526,11 +526,11 @@ export const events = [
       { team: 'U12 Pre-ECNL RL', time: '2:00 PM · Field 7', overnight: false },
     ],
     teams: [] },
-  { no: 19, sortDate: '2026-11-15', league: 'League', type: 'league', confirmed: true, action: true, travel: 'drive',
+  { no: 19, sortDate: '2026-11-15', league: 'League', type: 'league', confirmed: true, action: false, closed: true, travel: 'drive',
     ages: FALL_LEAGUE_AGES, teamsList: FALL_LEAGUE_TEAMS,
     name: 'League @ PDA White', dates: 'Sun, Nov 15, 2026', location: 'Toms River, NJ',
     venue: 'Toms River High School North, 1245 Old Freehold Rd, Toms River, NJ 08753 — Field 1',
-    note: 'Rescheduled from Sun, Sep 27, which was rained out. Times and fields from PlayMetrics, checked Nov 4, and approved in Athlete One. Two venues, both in Toms River — not the PDA complex. The U13 and U14 teams play at Toms River HS North, Field 1; the U12s play at Walnut Street Elementary, Field 1. All six teams play PDA Blue in Somerset on Saturday, Nov 14 and stay Saturday night. Somerset to Toms River is about an hour, so book near Toms River, not Somerset.',
+    note: 'Played Sun, Nov 15, 2026. Rescheduled from Sun, Sep 27, which was rained out. Times and fields from PlayMetrics, checked Nov 4, and approved in Athlete One. Two venues, both in Toms River — not the PDA complex. The U13 and U14 teams play at Toms River HS North, Field 1; the U12s play at Walnut Street Elementary, Field 1. All six teams play PDA Blue in Somerset on Saturday, Nov 14 and stay Saturday night. Somerset to Toms River is about an hour, so book near Toms River, not Somerset.',
     // PlayMetrics, Nov 4. This supersedes Josh Osit's Nov 2 email, which had U13 RL and U14 RL
     // the other way round (U13 RL 12:30, U14 RL 2:15).
     // Walnut Street Elementary appears in PlayMetrics under two names; it is one venue.
@@ -574,11 +574,11 @@ export const events = [
     name: 'League @ FC Delco', dates: 'Sat, May 8, 2027', location: 'Pennsylvania', note: '', teams: [] },
 
   // ================= LEAGUE CUP — away match needing a hotel (U15–U18/19) =================
-  { no: 28, sortDate: '2026-12-13', league: 'League', type: 'league', confirmed: true, action: true, travel: 'drive',
+  { no: 28, sortDate: '2026-12-13', league: 'League', type: 'league', confirmed: true, action: false, closed: true, travel: 'drive',
     ages: ['U15', 'U16', 'U17', 'U18/19'],
     teamsList: ['U15 ECNL', 'U15 ECNL RL', 'U16 ECNL', 'U16 ECNL RL', 'U17 ECNL', 'U17 ECNL RL', 'U18/19 ECNL', 'U18/19 ECNL RL'],
     name: 'League Cup @ PDA Blue', dates: 'Sun, Dec 13, 2026', location: 'PDA Blue, New Jersey', venue: PDA_COMPLEX,
-    note: 'Away game at PDA Blue, NJ. All teams also have a home League Cup game Saturday, Dec 12 (vs Match Fit) in Maryland. Overnight rule applies: U15 and U16 teams (kickoff before 1:00 PM) stay Saturday night; U17 and U18/19 teams travel Sunday morning. Kickoffs below from Athlete One: ECNL teams on Field 5, RL teams on Field 3.',
+    note: 'Played Sun, Dec 13, 2026. Away game at PDA Blue, NJ. All teams also have a home League Cup game Saturday, Dec 12 (vs Match Fit) in Maryland. Overnight rule applies: U15 and U16 teams (kickoff before 1:00 PM) stay Saturday night; U17 and U18/19 teams travel Sunday morning. Kickoffs below from Athlete One: ECNL teams on Field 5, RL teams on Field 3.',
     // Harry, Tue Dec 8: the 1:00 PM NJ rule applies to this weekend. 2:00 and 4:00 PM kickoffs travel Sunday.
     // Times from the PlayMetrics team calendars (League Cup schedules activated in A1, Aug 27).
     games: [
