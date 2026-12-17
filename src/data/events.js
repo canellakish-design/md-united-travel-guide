@@ -638,11 +638,13 @@ export const events = [
         hotels: [
           { name: 'Hyatt Select Richmond Chester', address: '13148 Kingston Ave, Chester, VA 23836', rooms: '17 rooms', bookLink: 'https://app.eventpipe.com/event/08a5a6d6-a3da-4628-a56d-e9e721703456/search/G-00970071' },
         ] },
-      { team: 'U14 ECNL RL', bookDeadline: 'Sat, Dec 19 @ 11:59 PM PT',
+      { team: 'U14 ECNL RL', bookDeadline: 'Sat, Dec 19 @ 11:59 PM PT (G-00962973) · Tue, Dec 22 @ 11:59 PM PT (G-00970153)',
         arrivalDate: 'Fri, Mar 5 (night before)', nights: '2 · Fri·Sat',
-        teamCode: 'Group G-00962973', hotelLink: 'https://app.eventpipe.com/event/08a5a6d6-a3da-4628-a56d-e9e721703456/search/G-00962973',
+        teamCode: 'Group G-00962973 · G-00970153', hotelLink: 'https://app.eventpipe.com/event/08a5a6d6-a3da-4628-a56d-e9e721703456/search/G-00962973',
         hotels: [
-          { name: 'TRU by Hilton Thornburg', address: '6524 Dominion Raceway Ave, Woodford, VA 22580', rooms: '18 room nights held', bookLink: 'https://app.eventpipe.com/event/08a5a6d6-a3da-4628-a56d-e9e721703456/search/G-00962973' },
+          { name: 'TRU by Hilton Thornburg', address: '6524 Dominion Raceway Ave, Woodford, VA 22580', rooms: '9 rooms · Group G-00962973 · book by Sat, Dec 19', bookLink: 'https://app.eventpipe.com/event/08a5a6d6-a3da-4628-a56d-e9e721703456/search/G-00962973' },
+          { name: 'TRU by Hilton Thornburg', address: '6524 Dominion Raceway Ave, Woodford, VA 22580', rooms: '2 rooms · Group G-00970153 · book by Tue, Dec 22', bookLink: 'https://app.eventpipe.com/event/08a5a6d6-a3da-4628-a56d-e9e721703456/search/G-00970153' },
+          { name: 'Comfort Suites Fredericksburg South', address: '4615 Southpoint Parkway, Fredericksburg, VA 22407', rooms: '5 rooms · Group G-00970153 · book by Tue, Dec 22', bookLink: 'https://app.eventpipe.com/event/08a5a6d6-a3da-4628-a56d-e9e721703456/search/G-00970153' },
         ] },
     ] },
 
