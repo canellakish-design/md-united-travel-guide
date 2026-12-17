@@ -594,11 +594,11 @@ export const events = [
     teams: [] },
 
   // ================= Jefferson Cup — youngers weekend =================
-  { no: 26, sortDate: '2027-03-06', ages: ['U10', 'U11', 'U13', 'U14'],
-    teamsList: ['U10 Red', 'U11 Pre-ECNL', 'U11 Pre-ECNL RL', 'U13 ECNL', 'U14 ECNL', 'U14 ECNL RL'],
+  { no: 26, sortDate: '2027-03-06', ages: ['U10', 'U11', 'U12', 'U13', 'U14'],
+    teamsList: ['U10 Red', 'U11 Pre-ECNL', 'U11 Pre-ECNL RL', 'U12 Pre-ECNL', 'U13 ECNL', 'U14 ECNL', 'U14 ECNL RL'],
     confirmed: true, action: true, travel: 'drive',
     league: 'Tournament', name: 'Jefferson Cup (Youngers)', dates: 'Mar 6–7, 2027 (Sat–Sun)', location: 'Richmond, VA',
-    note: 'Teams: U10 Red, U11 Pre-ECNL, U11 Pre-ECNL RL, U13 ECNL, U14 ECNL, U14 ECNL RL. All teams book through 288 Travel. Hotel blocks are open for U10 Red, U11 Pre-ECNL, U11 Pre-ECNL RL and U14 ECNL RL; U13 ECNL and U14 ECNL blocks are posted here when they open. Booking help: 288 Travel, (804) 476-0511 ext. 4, RUSupport@288travel.com, Mon–Fri 8 AM–6 PM ET; reference your Group ID.',
+    note: 'Teams: U10 Red, U11 Pre-ECNL, U11 Pre-ECNL RL, U12 Pre-ECNL, U13 ECNL, U14 ECNL, U14 ECNL RL. All teams book through 288 Travel. Hotel blocks are open for every team. Booking help: 288 Travel, (804) 476-0511 ext. 4, RUSupport@288travel.com, Mon–Fri 8 AM–6 PM ET; reference your Group ID.',
     teams: [
       { team: 'U10 Red', bookDeadline: 'Tue, Dec 22 @ 11:59 PM PT',
         arrivalDate: 'Fri, Mar 5 (night before)', nights: '2 · Fri·Sat',
@@ -618,6 +618,25 @@ export const events = [
         teamCode: 'Group G-00970081', hotelLink: 'https://app.eventpipe.com/event/08a5a6d6-a3da-4628-a56d-e9e721703456/search/G-00970081',
         hotels: [
           { name: 'Sheraton Richmond Airport Hotel', address: '5501 Eubank Road, Sandston, VA 23150', rooms: '15 rooms', bookLink: 'https://app.eventpipe.com/event/08a5a6d6-a3da-4628-a56d-e9e721703456/search/G-00970081' },
+        ] },
+      { team: 'U12 Pre-ECNL', bookDeadline: 'Tue, Dec 22 @ 6:30 AM ET',
+        arrivalDate: 'Fri, Mar 5 (night before)', nights: '2 · Fri·Sat',
+        teamCode: 'Group G-00970053', hotelLink: 'https://app.eventpipe.com/event/08a5a6d6-a3da-4628-a56d-e9e721703456/search/G-00970053',
+        hotels: [
+          { name: 'Homewood Suites by Hilton Richmond Airport', address: '5996 Audubon Dr, Sandston, VA 23150', rooms: '14 rooms', bookLink: 'https://app.eventpipe.com/event/08a5a6d6-a3da-4628-a56d-e9e721703456/search/G-00970053' },
+        ] },
+      { team: 'U13 ECNL', bookDeadline: 'Tue, Dec 22 @ 11:59 PM PT',
+        arrivalDate: 'Fri, Mar 5 (night before)', nights: '2 · Fri·Sat',
+        teamCode: 'Group G-00970062 · G-00970106', hotelLink: 'https://app.eventpipe.com/event/08a5a6d6-a3da-4628-a56d-e9e721703456/search/G-00970062',
+        hotels: [
+          { name: 'Holiday Inn Express and Suites Chester', address: '1911 West Hundred Road, Chester, VA 23836', rooms: '14 rooms · Group G-00970062', bookLink: 'https://app.eventpipe.com/event/08a5a6d6-a3da-4628-a56d-e9e721703456/search/G-00970062' },
+          { name: 'Homewood Suites by Hilton Richmond - Chester', address: '12810 Old Stage Road, Chester, VA 23836', rooms: '5 rooms · Group G-00970106', bookLink: 'https://app.eventpipe.com/event/08a5a6d6-a3da-4628-a56d-e9e721703456/search/G-00970106' },
+        ] },
+      { team: 'U14 ECNL', bookDeadline: 'Tue, Dec 22 @ 11:59 PM PT',
+        arrivalDate: 'Fri, Mar 5 (night before)', nights: '2 · Fri·Sat',
+        teamCode: 'Group G-00970071', hotelLink: 'https://app.eventpipe.com/event/08a5a6d6-a3da-4628-a56d-e9e721703456/search/G-00970071',
+        hotels: [
+          { name: 'Hyatt Select Richmond Chester', address: '13148 Kingston Ave, Chester, VA 23836', rooms: '17 rooms', bookLink: 'https://app.eventpipe.com/event/08a5a6d6-a3da-4628-a56d-e9e721703456/search/G-00970071' },
         ] },
       { team: 'U14 ECNL RL', bookDeadline: 'Sat, Dec 19 @ 11:59 PM PT',
         arrivalDate: 'Fri, Mar 5 (night before)', nights: '2 · Fri·Sat',
