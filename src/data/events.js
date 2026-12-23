@@ -106,6 +106,8 @@ const LWR_U17_FAIRFIELD_BOOKING = 'https://app.eventconnect.io/events/45586/hote
 const LWR_U16_CARETTA_BOOKING = 'https://app.eventconnect.io/events/45586/hotels?registration=2388674&hotelContractId=324497'
 const LWR_U16_CORAL_BOOKING = 'https://app.eventconnect.io/events/45586/hotels?registration=2388674&hotelContractId=324485'
 const LWR_U18_STAYBRIDGE_BOOKING = 'https://app.eventconnect.io/events/45586/hotels?registration=2388677&hotelContractId=364561'
+// ECNL Girls Florida Spring 2027 / Lakewood Ranch (Feb 26–28) EventConnect team block (Jen Pagliaro email of Dec 23)
+const FLSPRING_U15_BOOKING = 'http://url5260.eventconnect.io/ls/click?upn=u001.cUCSVxMZY2gTfuHKt-2FJ5Q5bv00MV60A6WyEsD9ygjFaK7XSNsyXltxOMGNW299Fce8RfWkZ6ov9wh7DLbDCS3-2BBBcKt-2BVuUIXZMYVjDCiVojQCw7YdTyygeGPn7tc3lyjJ8qAJyWBLYQUChCVekXB7W90efFLh8hdFrVQESRtLwzel4Y2JnpbMqyOPCM4by-2Bw3kwq7IX4KQLPfgJpM3UsnWhKB1gpeu-2BW-2FmDjzyO8VGK3QuaSe71bSTa6FJKkKutiw24ErYJS1j5yteQbiq0d7hJvm4UYbvxFsMNqAIqgoI-3DVCPt_w31U-2F1YMhLU7dy-2BxDmaakwuTWn8o4WB6JO1lMeHYmr8CmtOVHSTYjjQ9P5Y0sbNsEQcr3eCGFrUQz2cwXGQCurFLoZ6-2Fk3w-2Fmh9K8AoVa0qvd81Xcl2yQHD1YPgjSn7foNxyq2LIpXAvPu4665MsKb4a4Qcdg0xojOxY5tv0tcyeUPJANYwZvyxYNDC3lcvMDfTnGowqtB1kJYsOXes93VPWCDSuw97FnlkNgByeOzylrYfovSZA1aP3eMguaircUFdg37xqvGSsNH3Lu6vogIUJIIGOJ2zERav2ju6pksimZph3i16Zr0WKTosj1eB3kr6flKxK902zigj-2BwvjUwEw4rC3SDMpI40EIABaGMiJHDKwOolYWI3UjKhEyTQfcoHEISXyZUSaFO9Hqxjv-2BfhwurmRgQhEbu-2FKV0-2BTBkGeWvUeQGn0raC4gt5eX7OI-2FiMoU-2FZVRd-2BHqRIxJkhFSc8BmoOkuBrMy-2FxPWc7-2BWVh4-3D'
 
 
 // NCFC Girls Junior Showcase (Raleigh, Nov 7–8) — Team Travel Source group-block links
@@ -326,7 +328,12 @@ export const events = [
     dates: 'Feb 26–28, 2027 (Fri–Sun)', location: 'Lakewood Ranch, FL',
     note: 'U15 ECNL only. U18/19 ECNL plays ECNL Girls Florida Winter, Jan 9–11.',
     teams: [
-      { team: 'U15 ECNL', players: 16, playerRooms: 16, coaches: 'Scott Villagran', coachRooms: 1, bookDeadline: '', teamCode: '', hotelLink: '', hotels: [] },
+      { team: 'U15 ECNL', players: 16, playerRooms: 16, coaches: 'Scott Villagran', coachRooms: 1,
+        bookDeadline: 'Tue, Dec 29 @ 7:00 PM EST', arrivalDate: 'Thu, Feb 25 (night before)', nights: '3 · Thu·Fri·Sat',
+        teamCode: '#2449198', hotelLink: FLSPRING_U15_BOOKING,
+        hotels: [
+          { name: 'Comfort Inn & Suites Sarasota I75', address: '5931 Commercial Way, Sarasota, FL', rooms: '18 rooms · Standard Room, 2 Queen Beds · $259 per night plus tax · 941-342-8778', bookLink: FLSPRING_U15_BOOKING },
+        ] },
     ],
   },
 
