@@ -605,7 +605,7 @@ export const events = [
     teamsList: ['U10 Red', 'U11 Pre-ECNL', 'U11 Pre-ECNL RL', 'U12 Pre-ECNL', 'U12 South Calvert', 'U12 South Charles', 'U13 ECNL', 'U13 ECNL RL', 'U14 ECNL', 'U14 ECNL RL'],
     confirmed: true, action: true, travel: 'drive',
     league: 'Tournament', name: 'Jefferson Cup (Youngers)', dates: 'Mar 6–7, 2027 (Sat–Sun)', location: 'Richmond, VA',
-    note: 'Teams: U10 Red, U11 Pre-ECNL, U11 Pre-ECNL RL, U12 Pre-ECNL, U12 South Calvert, U12 South Charles, U13 ECNL, U13 ECNL RL, U14 ECNL, U14 ECNL RL. All teams book through 288 Travel. U12 South Charles: the team will move from the Avid Hotel Richmond North to a hotel with rooms that accommodate 4. The team will be emailed once the new hotel is secured. Hotel blocks for U12 South Calvert and U13 ECNL RL are open until Mon, Jan 4, 2027. Booking help: 288 Travel, (804) 476-0511 ext. 4, RUSupport@288travel.com, Mon–Fri 8 AM–6 PM ET; reference your Group ID.',
+    note: 'Teams: U10 Red, U11 Pre-ECNL, U11 Pre-ECNL RL, U12 Pre-ECNL, U12 South Calvert, U12 South Charles, U13 ECNL, U13 ECNL RL, U14 ECNL, U14 ECNL RL. All teams book through 288 Travel. Hotel blocks for U12 South Calvert, U12 South Charles and U13 ECNL RL are open until Mon, Jan 4, 2027. U12 South Charles: the team hotel changed on Wed, Dec 30 from the Avid Hotel Richmond North to the DoubleTree by Hilton Richmond Airport. Booking help: 288 Travel, (804) 476-0511 ext. 4, RUSupport@288travel.com, Mon–Fri 8 AM–6 PM ET; reference your Group ID.',
     teams: [
       { team: 'U10 Red', bookDeadline: 'Tue, Dec 22 @ 11:59 PM PT',
         arrivalDate: 'Fri, Mar 5 (night before)', nights: '2 · Fri·Sat',
@@ -639,9 +639,12 @@ export const events = [
           { name: 'Hilton Garden Inn Richmond Airport', address: '441 International Center Dr, Sandston, VA 23150', rooms: '6 room nights held', bookLink: 'https://app.eventpipe.com/event/08a5a6d6-a3da-4628-a56d-e9e721703456/search/G-00988463' },
           { name: 'Holiday Inn Express Richmond Airport', address: '491 International Center Dr, Sandston, VA 23150', rooms: '10 room nights held', bookLink: 'https://app.eventpipe.com/event/08a5a6d6-a3da-4628-a56d-e9e721703456/search/G-00988463' },
         ] },
-      { team: 'U12 South Charles',
+      { team: 'U12 South Charles', bookDeadline: 'Mon, Jan 4 @ 11:59 PM PT',
         arrivalDate: 'Fri, Mar 5 (night before)', nights: '2 · Fri·Sat',
-        hotelLink: '', hotels: [] },
+        teamCode: 'Group G-00989046', hotelLink: 'https://app.eventpipe.com/event/08a5a6d6-a3da-4628-a56d-e9e721703456/search/G-00989046',
+        hotels: [
+          { name: 'DoubleTree by Hilton Richmond Airport', address: '445 International Center Dr, Sandston, VA 23150', rooms: '13 rooms (2 queen beds)', bookLink: 'https://app.eventpipe.com/event/08a5a6d6-a3da-4628-a56d-e9e721703456/search/G-00989046' },
+        ] },
       { team: 'U13 ECNL', bookDeadline: 'Tue, Dec 22 @ 11:59 PM PT',
         arrivalDate: 'Fri, Mar 5 (night before)', nights: '2 · Fri·Sat',
         teamCode: 'Group G-00970062 · G-00970106', hotelLink: 'https://app.eventpipe.com/event/08a5a6d6-a3da-4628-a56d-e9e721703456/search/G-00970062',
